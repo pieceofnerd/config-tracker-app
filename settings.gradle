@@ -1,0 +1,3 @@
+rootProject.name = 'config-tracker'
+include 'config-change-service'
+include 'notification-service'
